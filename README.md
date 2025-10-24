@@ -4,7 +4,7 @@
 Los comandos descritos en este manual han sido verificados en un entorno basado en Ubuntu 20.04 LTS. Si bien se espera un comportamiento equivalente en otras distribuciones, pueden existir variaciones en sintaxis o dependencias requeridas.
 
 ## Instalación de Docker (y Docker Compose):
-Para la instalación de la base de datos, se recomienda tener instalado el el equipo Docker. Para este caso de uso, se utilizó la versión 28.1.1. Ver la guía oficial de instalación de docker en https://docs.docker.com/engine/install/. 
+Para la instalación de la base de datos, se recomienda tener instalado en el equipo Docker. Para este caso de uso, se utilizó la versión 28.1.1. Ver la guía oficial de instalación de docker en https://docs.docker.com/engine/install/. 
 
 En Ubuntu, para verificar que Docker se encuentre activo en el equipo, se puede usar el comando:
 ``` bash
